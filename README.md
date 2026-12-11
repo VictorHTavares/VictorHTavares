@@ -1,14 +1,14 @@
 <h1 align="center">Victor Hugo Tavares de Oliveira</h1>
 
 <p align="center">
-  Desenvolvedor full stack · sistemas de gestão pública
+  Desenvolvedor full stack · sistemas de gestão
 </p>
 
 ---
 
 ### Sobre
 
-Desenvolvedor na **Modernização Pública e Informática**, onde trabalho na modernização de sistemas de gestão pública: telas web novas sobre bancos de dados legados, regras de negócio de licitações e contratos, e integrações com plataformas externas por API.
+Desenvolvedor full stack com experiência em sistemas de gestão: telas web novas sobre bancos de dados legados, regras de negócio complexas (como licitações e contratos) e integrações com plataformas externas por API.
 
 ### No dia a dia
 
@@ -32,4 +32,4 @@ Desenvolvedor na **Modernização Pública e Informática**, onde trabalho na mo
 
 ### Projetos
 
-Meus projetos profissionais ficam em repositórios privados da empresa. Projetos pessoais e estudos serão publicados aqui.
+Projetos pessoais e estudos serão publicados aqui.
